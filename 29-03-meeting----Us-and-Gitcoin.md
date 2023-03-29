@@ -11,7 +11,7 @@ On 29/03 we had a 45 min meeting with Gitcoin collaborators, were present: @baok
       -They are organizing previous rounds data and Gitcoin operational data so it could be available for public use 
 
   
-### Suggestions:  
+#### Suggestions:  
    
   - works on something that automates the easy checking so the grants verification can be done in a fun way by , maybe, some crowd knowledge that validates it ( compared the fun nice voting on grants system to the black box grants analyses process)    
 
